@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fruit Fair - Hortifruti</title>
+  <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">🍏 Fruit Fair</div>
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="Buscar frutas...">
+      <button class="btn-add" onclick="toggleForm()">+ Adicionar Fruta</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Formulário -->
+    <div class="form-container" id="formContainer">
+      <input type="text" id="nomeFruta" placeholder="Nome da fruta" required>
+      <input type="number" id="estoqueFruta" placeholder="Quantidade em estoque" required>
+      <input type="file" id="imagemFruta" accept="image/*">
+      <button onclick="salvarFruta()">Salvar</button>
+    </div>
+
+    <!-- Botões de ordenação -->
+    <div class="sort-buttons">
+      <button class="btn-sort" onclick="ordenarNome('asc')">Nome A-Z</button>
+      <button class="btn-sort" onclick="ordenarNome('desc')">Nome Z-A</button>
+      <button class="btn-sort" onclick="ordenarEstoque('desc')">Estoque ↑</button>
+      <button class="btn-sort" onclick="ordenarEstoque('asc')">Estoque ↓</button>
+    </div>
+
+    <h2>Estoque de Frutas</h2>
+    <div class="grid" id="fruitGrid"></div>
+  </main>
+
+  <footer>
+    &copy; 2025 Fruit Fair - Seu hortifruti de confiança
+  </footer>
+  <script src="JS/java.js"></script>
+</body>
+</html>
